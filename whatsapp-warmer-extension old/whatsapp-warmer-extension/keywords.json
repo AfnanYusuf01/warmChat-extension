@@ -1,0 +1,126 @@
+{
+  "conversationFlows": [
+    {
+      "id": "flow_business_id",
+      "name": "Business Flow - Indonesia",
+      "language": "indonesia",
+      "openingMessages": [
+        "{Mohon izin|Dengan hormat} {saya ingin menanyakan tentang layanan|saya tertarik mengetahui lebih detail|boleh tahu lebih lanjut tentang produk}",
+        "{Saya dapat referensi|Ada rekomendasi} tentang {bisnis Anda|layanan yang ditawarkan|perusahaan ini}",
+        "{Berdasarkan informasi|Melalui penelusuran} {saya menemukan profil bisnis Anda|saya tertarik untuk berkolaborasi}"
+      ],
+      "rules": [
+        {
+          "keywords": ["spesifikasi", "fitur", "cara kerja", "kapasitas", "fungsi"],
+          "responses": [
+            "{Kami akan uraikan penjelasan|Siap memberikan gambaran} {mengenai aspek yang ditanyakan|tentang hal tersebut} {secara menyeluruh|dengan uraian lengkap}",
+            "{Untuk hal ini|Mengenai permintaan Anda} {ahli kami siap memberikan penjelasan|kami berikan informasi yang diperlukan} {sesuai keperluan operasional|guna pemahaman yang utuh}"
+          ]
+        },
+        {
+          "keywords": ["harga", "biaya", "investasi", "anggaran", "pembiayaan"],
+          "responses": [
+            "{Untuk komponen ini|Mengenai aspek tersebut} {kami siapkan rincian terperinci|kami ajukan struktur yang jelas} {sesuai kesepakatan bersama|berdasarkan ruang lingkup}",
+            "{Tim terkait|Unit yang menangani} {akan melakukan koordinasi|siap berdiskusi lebih jauh} {untuk pembahasan lebih lanjut|guna analisis menyeluruh}"
+          ]
+        },
+        {
+          "keywords": ["waktu", "jadwal", "timeline", "deadline", "durasi"],
+          "responses": [
+            "{Mengenai aspek ini|Untuk hal tersebut} {kami atur perencanaan eksekusi|kami siapkan kalender kegiatan} {dengan tahapan yang terstruktur|meliputi proses bertahap}",
+            "{Koordinasi pelaksanaan|Penyelarasan agenda} {dilakukan melalui pertemuan tersendiri|kami fasilitasi pembicaraan khusus} {untuk kepastian pelaksanaan|guna akurasi pelaksanaan}"
+          ]
+        },
+        {
+          "keywords": ["demo", "trial", "percobaan", "uji coba", "pilot"],
+          "responses": [
+            "{Untuk tahap ini|Pada fase tersebut} {kami siapkan lingkungan khusus|kami atur setting terpisah} {dengan konfigurasi representatif|menggunakan data contoh}",
+            "{Pada masa evaluasi|Selama periode penilaian} {kami atur presentasi langsung|kami siapkan pemaparan visual} {dengan skenario nyata|sesuai kondisi aktual}"
+          ]
+        },
+        {
+          "keywords": ["kolaborasi", "kerja sama", "partnership", "kemitraan", "sinergi"],
+          "responses": [
+            "{Kami sangat mendukung|Kami menyambut positif} {untuk membahas peluang bersama|mendiskusikan kemungkinan bersama} {yang memberikan keuntungan kedua belah pihak|dengan proposisi nilai yang jelas}",
+            "{Mengenai topik ini|Untuk hal tersebut} {kami memiliki divisi tersendiri|kami siap mengatur pertemuan} {guna eksplorasi lebih mendalam|untuk keselarasan yang optimal}"
+          ]
+        },
+        {
+          "keywords": ["proposal", "penawaran", "quotation", "estimasi", "rincian"],
+          "responses": [
+            "{Untuk dokumen ini|Mengenai bahan tersebut} {kami akan persiapkan dalam waktu singkat|kami atur jadwal pengerjaan} {dengan penjabaran komprehensif|meliputi semua aspek teknis}",
+            "{Kami proses permohonan Anda|Bahan sedang dikerjakan} {dengan mempertimbangkan permintaan|berdasarkan cakupan yang ditetapkan} {untuk hasil terbaik|dengan ketepatan maksimal}"
+          ]
+        },
+        {
+          "keywords": ["rekomendasi", "referensi", "perusahaan", "bisnis", "profil"],
+          "responses": [
+            "{Terima kasih atas kepercayaan|Kami hargai rujukan} {kami memiliki portofolio lengkap|kami siap berbagi pengalaman} {dengan berbagai klien sebelumnya|meliputi berbagai industri}",
+            "{Apresiasi untuk minat|Senang menerima rujukan} {kami akan bagikan profil perusahaan|kami siapkan data lengkap} {tentang perkembangan organisasi|mengenai pencapaian yang telah diraih}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flow_business_en",
+      "name": "Business Flow - English",
+      "language": "english",
+      "openingMessages": [
+        "{With permission|Respectfully} {I'd like to inquire about services|I'm interested in learning more details|may I know more about products}",
+        "{I received referral|There's recommendation} about {your business|services offered|this company}",
+        "{Based on information|Through research} {I found your business profile|I'm interested in collaboration}"
+      ],
+      "rules": [
+        {
+          "keywords": ["specification", "features", "operation", "capacity", "functionality"],
+          "responses": [
+            "{We'll provide detailed explanation|Ready to give overview} {regarding your inquiry|about the matter} {in comprehensive manner|with complete description}",
+            "{For this matter|Regarding your request} {our specialists are available|we'll provide needed information} {according to operational needs|for complete understanding}"
+          ]
+        },
+        {
+          "keywords": ["pricing", "cost", "investment", "budget", "financing"],
+          "responses": [
+            "{For this component|Regarding this aspect} {we'll prepare detailed breakdown|we propose clear structure} {according to mutual agreement|based on scope defined}",
+            "{Related team|Designated unit} {will coordinate directly|ready for further discussion} {for additional conversation|for thorough analysis}"
+          ]
+        },
+        {
+          "keywords": ["timeline", "schedule", "deadline", "duration", "timing"],
+          "responses": [
+            "{Regarding this aspect|For this matter} {we'll arrange execution plan|we prepare activity calendar} {with structured phases|including gradual process}",
+            "{Implementation coordination|Agenda alignment} {conducted through separate meeting|we facilitate special discussion} {for execution certainty|for accuracy in delivery}"
+          ]
+        },
+        {
+          "keywords": ["demonstration", "trial", "testing", "pilot", "evaluation"],
+          "responses": [
+            "{For this stage|During this phase} {we prepare special environment|we arrange separate setting} {with representative configuration|using sample data}",
+            "{During assessment period|Throughout evaluation term} {we arrange live presentation|we prepare visual exposition} {with real scenarios|according to actual conditions}"
+          ]
+        },
+        {
+          "keywords": ["collaboration", "partnership", "alliance", "cooperation", "synergy"],
+          "responses": [
+            "{We fully support|We welcome positively} {to discuss mutual opportunities|exploring possibilities together} {with benefits for both parties|with clear value proposition}",
+            "{Regarding this topic|For this subject} {we have dedicated division|we ready to arrange meeting} {for deeper exploration|for optimal alignment}"
+          ]
+        },
+        {
+          "keywords": ["proposal", "quotation", "estimate", "offer", "detailed"],
+          "responses": [
+            "{For this document|Regarding these materials} {we'll prepare shortly|we schedule completion} {with comprehensive elaboration|covering all technical aspects}",
+            "{We process your request|Materials being worked on} {considering your requirements|based on established scope} {for optimal outcome|with maximum precision}"
+          ]
+        },
+        {
+          "keywords": ["recommendation", "referral", "company", "business", "profile"],
+          "responses": [
+            "{Thank you for confidence|We value introduction} {we maintain complete portfolio|we ready to share experience} {with various previous clients|covering multiple industries}",
+            "{Appreciation for interest|Pleased to receive reference} {we'll share organizational profile|we prepare complete data} {about company development|regarding achievements accomplished}"
+          ]
+        }
+      ]
+    }
+  ]
+}

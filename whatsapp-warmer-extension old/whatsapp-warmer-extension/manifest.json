@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "WarmChat Pro",
+  "version": "3.1",
+  "description": "Professional WhatsApp account warmer with intelligent auto-reply",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://web.whatsapp.com/*"
+  ],
+  "web_accessible_resources": [{
+    "resources": ["wa2.js", "keywords.json"],
+    "matches": ["https://web.whatsapp.com/*"]
+  }],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ],
+  "action": {
+    "default_title": "WarmChat Pro"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

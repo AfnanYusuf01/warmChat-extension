@@ -1,0 +1,38 @@
+{
+  "languages": {
+    "indonesia": {
+      "name": "Bahasa Indonesia",
+      "messages": {
+        "greeting_morning": "Selamat pagi {nama|bro|sis}",
+        "greeting_afternoon": "Selamat siang {nama|bro|sis}",
+        "greeting_evening": "Selamat sore {nama|bro|sis}",
+        "opening_1": "Halo {apa kabar?|semoga sehat selalu|semoga baik-baik saja}",
+        "opening_2": "{Hai|Halo} {ada yang bisa saya bantu?|bisa bantu apa?|ada kebutuhan apa?}",
+        "opening_3": "Selamat {pagi|siang|sore} {saya tertarik dengan produk Anda|mau tanya tentang layanan|ingin konsultasi}",
+        "response_help": "{Tentu|Siap|Baik} {boleh tahu butuh bantuan apa?|ada yang bisa dibantu?|saya siap membantu}",
+        "response_question": "{Silakan|Okay} {bertanya saja|tanyakan apa yang perlu|saya akan jawab pertanyaannya}",
+        "response_product": "{Produk|Layanan} {kami sangat bagus|berkualitas tinggi|terbaik di kelasnya}",
+        "response_thanks": "{Sama-sama|Terima kasih kembali|Dengan senang hati}",
+        "closing_1": "{Terima kasih|Makasih} {atas waktunya|atas perhatiannya|sudah menghubungi}",
+        "closing_2": "Sampai {jumpa|ketemu|berbincang} lagi"
+      }
+    },
+    "english": {
+      "name": "English",
+      "messages": {
+        "greeting_morning": "Good morning {name|bro|mate}",
+        "greeting_afternoon": "Good afternoon {name|bro|mate}",
+        "greeting_evening": "Good evening {name|bro|mate}",
+        "opening_1": "Hello {how are you?|hope you're doing well|hope everything is good}",
+        "opening_2": "{Hi|Hello} {how can I help you?|what can I do for you?|do you need anything?}",
+        "opening_3": "Good {morning|afternoon|evening} {I'm interested in your product|I want to ask about your service|I'd like to consult}",
+        "response_help": "{Sure|Okay|Alright} {what do you need help with?|how can I assist?|I'm here to help}",
+        "response_question": "{Please|Go ahead} {ask away|what would you like to know?|I'll answer your questions}",
+        "response_product": "Our {product|service} is {very good|high quality|the best in its class}",
+        "response_thanks": "{You're welcome|My pleasure|Happy to help}",
+        "closing_1": "{Thank you|Thanks} {for your time|for your attention|for contacting us}",
+        "closing_2": "See you {soon|later|again}"
+      }
+    }
+  }
+}
